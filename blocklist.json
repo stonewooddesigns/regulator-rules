@@ -1,0 +1,549 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-12-12",
+  "rules": [
+    {
+      "id": "google-ai-overviews",
+      "name": "Google AI Overviews",
+      "category": "search",
+      "enabled": true,
+      "urlPatterns": ["*://www.google.com/*", "*://www.google.com.au/*", "*://www.google.co.uk/*"],
+      "domSelectors": [
+        ".WaaZC",
+        ".M8OgIe",
+        ".vKHkMe",
+        "[data-attrid='ai_overview']",
+        "[jsname='UjBHL']",
+        "div[data-sgrd='true']",
+        ".kp-wholepage-osrp",
+        "[data-async-context*='ai_overview']",
+        ".ai-overview-container"
+      ],
+      "css": ".WaaZC, .M8OgIe, .vKHkMe, [data-attrid='ai_overview'], [jsname='UjBHL'], div[data-sgrd='true'], .kp-wholepage-osrp, [data-async-context*='ai_overview'] { display: none !important; visibility: hidden !important; }"
+    },
+    {
+      "id": "bing-ai-chat",
+      "name": "Bing AI Chat",
+      "category": "search",
+      "enabled": true,
+      "urlPatterns": ["*://www.bing.com/*"],
+      "domSelectors": [
+        "#b_sydConv",
+        ".b_sydConvCont",
+        ".cib-serp-main",
+        "cib-serp",
+        "#codex-chat-container",
+        ".b_sydWelcome",
+        ".b_sydChat"
+      ],
+      "css": "#b_sydConv, .b_sydConvCont, .cib-serp-main, cib-serp, #codex-chat-container, .b_sydWelcome, .b_sydChat { display: none !important; }"
+    },
+    {
+      "id": "perplexity-injections",
+      "name": "Perplexity AI Injections",
+      "category": "search",
+      "enabled": true,
+      "urlPatterns": ["*://*/*"],
+      "domSelectors": [
+        "[data-perplexity]",
+        ".perplexity-inject",
+        ".perplexity-answer",
+        ".pplx-widget"
+      ],
+      "css": "[data-perplexity], .perplexity-inject, .perplexity-answer, .pplx-widget { display: none !important; }"
+    },
+    {
+      "id": "copilot-sidebar",
+      "name": "Copilot Sidebar",
+      "category": "microsoft",
+      "enabled": true,
+      "urlPatterns": ["*://*/*"],
+      "domSelectors": [
+        "#edge-copilot",
+        ".edge-copilot-sidebar",
+        "#copilot-frame",
+        "[data-copilot-sidebar]",
+        ".copilot-sidebar-container"
+      ],
+      "css": "#edge-copilot, .edge-copilot-sidebar, #copilot-frame, [data-copilot-sidebar] { display: none !important; width: 0 !important; }"
+    },
+    {
+      "id": "copilot-vision",
+      "name": "Copilot Vision",
+      "category": "microsoft",
+      "enabled": true,
+      "urlPatterns": ["*://*/*"],
+      "domSelectors": [
+        ".copilot-vision-container",
+        "[data-copilot-vision]",
+        ".vision-ai-panel"
+      ],
+      "css": ".copilot-vision-container, [data-copilot-vision], .vision-ai-panel { display: none !important; }"
+    },
+    {
+      "id": "copilot-newtab",
+      "name": "Copilot New Tab",
+      "category": "microsoft",
+      "enabled": true,
+      "urlPatterns": ["*://www.bing.com/*", "*://ntp.msn.com/*"],
+      "domSelectors": [
+        "#copilot-newTab",
+        ".copilot-ntp",
+        "[data-copilot-ntp]",
+        ".ntp-copilot-card"
+      ],
+      "css": "#copilot-newTab, .copilot-ntp, [data-copilot-ntp], .ntp-copilot-card { display: none !important; }"
+    },
+    {
+      "id": "copilot-writing",
+      "name": "Copilot Writing Assist",
+      "category": "microsoft",
+      "enabled": true,
+      "urlPatterns": ["*://*.office.com/*", "*://*.live.com/*"],
+      "domSelectors": [
+        ".copilot-compose",
+        "[data-copilot-write]",
+        ".ai-writing-assistant",
+        ".copilot-draft"
+      ],
+      "css": ".copilot-compose, [data-copilot-write], .ai-writing-assistant { display: none !important; }"
+    },
+    {
+      "id": "gmail-smart-compose",
+      "name": "Gmail Smart Compose",
+      "category": "google",
+      "enabled": true,
+      "urlPatterns": ["*://mail.google.com/*"],
+      "domSelectors": [
+        ".aeg",
+        ".gR",
+        "[data-smartcompose]",
+        ".smartCompose",
+        ".aSp"
+      ],
+      "css": ".aeg, .gR, [data-smartcompose], .smartCompose, .aSp { display: none !important; }"
+    },
+    {
+      "id": "gmail-help-write",
+      "name": "Gmail Help Me Write",
+      "category": "google",
+      "enabled": true,
+      "urlPatterns": ["*://mail.google.com/*"],
+      "domSelectors": [
+        "[data-help-me-write]",
+        ".gmail-ai-writing",
+        ".help-me-write-container",
+        "[aria-label*='Help me write']",
+        ".compose-gemini-button"
+      ],
+      "css": "[data-help-me-write], .gmail-ai-writing, .help-me-write-container, [aria-label*='Help me write'], .compose-gemini-button { display: none !important; }"
+    },
+    {
+      "id": "docs-ai-writing",
+      "name": "Google Docs AI",
+      "category": "google",
+      "enabled": true,
+      "urlPatterns": ["*://docs.google.com/*"],
+      "domSelectors": [
+        "[data-docs-ai]",
+        ".docs-ai-panel",
+        ".docs-gemini-button",
+        "[data-gemini-docs]",
+        ".ai-assist-panel"
+      ],
+      "css": "[data-docs-ai], .docs-ai-panel, .docs-gemini-button, [data-gemini-docs] { display: none !important; }"
+    },
+    {
+      "id": "sheets-ai-suggestions",
+      "name": "Google Sheets AI",
+      "category": "google",
+      "enabled": true,
+      "urlPatterns": ["*://docs.google.com/spreadsheets/*"],
+      "domSelectors": [
+        "[data-sheets-ai]",
+        ".sheets-ai-suggest",
+        ".formula-ai-help",
+        "[data-gemini-sheets]"
+      ],
+      "css": "[data-sheets-ai], .sheets-ai-suggest, .formula-ai-help, [data-gemini-sheets] { display: none !important; }"
+    },
+    {
+      "id": "youtube-summaries",
+      "name": "YouTube AI Summaries",
+      "category": "youtube",
+      "enabled": true,
+      "urlPatterns": ["*://www.youtube.com/*"],
+      "domSelectors": [
+        "ytd-video-description-ai-summary-renderer",
+        "#ai-summary",
+        ".ai-summary-container",
+        "[data-ai-summary]",
+        "yt-video-summary-renderer"
+      ],
+      "css": "ytd-video-description-ai-summary-renderer, #ai-summary, .ai-summary-container, [data-ai-summary], yt-video-summary-renderer { display: none !important; }"
+    },
+    {
+      "id": "youtube-comment-summaries",
+      "name": "YouTube Comment Summaries",
+      "category": "youtube",
+      "enabled": true,
+      "urlPatterns": ["*://www.youtube.com/*"],
+      "domSelectors": [
+        "ytd-comment-summary-renderer",
+        ".comment-summary-container",
+        "[data-comment-summary]"
+      ],
+      "css": "ytd-comment-summary-renderer, .comment-summary-container, [data-comment-summary] { display: none !important; }"
+    },
+    {
+      "id": "youtube-live-summaries",
+      "name": "YouTube Live Summaries",
+      "category": "youtube",
+      "enabled": true,
+      "urlPatterns": ["*://www.youtube.com/*"],
+      "domSelectors": [
+        ".live-chat-ai-summary",
+        "[data-live-summary]",
+        ".live-recap-ai"
+      ],
+      "css": ".live-chat-ai-summary, [data-live-summary], .live-recap-ai { display: none !important; }"
+    },
+    {
+      "id": "linkedin-ai-suggestions",
+      "name": "LinkedIn AI Posts",
+      "category": "social",
+      "enabled": true,
+      "urlPatterns": ["*://www.linkedin.com/*"],
+      "domSelectors": [
+        ".ai-suggestions-container",
+        "[data-ai-suggestions]",
+        ".msg-ai-suggestions",
+        ".share-box__ai-assist",
+        ".compose-ai-button"
+      ],
+      "css": ".ai-suggestions-container, [data-ai-suggestions], .msg-ai-suggestions, .share-box__ai-assist, .compose-ai-button { display: none !important; }"
+    },
+    {
+      "id": "linkedin-ai-profile",
+      "name": "LinkedIn AI Profile",
+      "category": "social",
+      "enabled": true,
+      "urlPatterns": ["*://www.linkedin.com/*"],
+      "domSelectors": [
+        ".profile-ai-suggestions",
+        "[data-ai-profile-help]",
+        ".ai-profile-writer"
+      ],
+      "css": ".profile-ai-suggestions, [data-ai-profile-help], .ai-profile-writer { display: none !important; }"
+    },
+    {
+      "id": "facebook-ai-summaries",
+      "name": "Facebook AI Summaries",
+      "category": "social",
+      "enabled": true,
+      "urlPatterns": ["*://www.facebook.com/*"],
+      "domSelectors": [
+        "[data-ai-comment-summary]",
+        ".fb-ai-suggestions",
+        "[aria-label*='AI generated']",
+        ".meta-ai-summary"
+      ],
+      "css": "[data-ai-comment-summary], .fb-ai-suggestions, [aria-label*='AI generated'], .meta-ai-summary { display: none !important; }"
+    },
+    {
+      "id": "twitter-grok",
+      "name": "Twitter/X Grok Button",
+      "category": "social",
+      "enabled": true,
+      "urlPatterns": ["*://twitter.com/*", "*://x.com/*"],
+      "domSelectors": [
+        "[data-testid='grok-button']",
+        "[data-testid='grokButton']",
+        ".grok-container",
+        "[aria-label*='Grok']",
+        "a[href*='/i/grok']",
+        ".grok-sidebar"
+      ],
+      "css": "[data-testid='grok-button'], [data-testid='grokButton'], .grok-container, [aria-label*='Grok'], a[href*='/i/grok'], .grok-sidebar { display: none !important; }"
+    },
+    {
+      "id": "twitter-ai-summaries",
+      "name": "Twitter/X AI Summaries",
+      "category": "social",
+      "enabled": true,
+      "urlPatterns": ["*://twitter.com/*", "*://x.com/*"],
+      "domSelectors": [
+        ".tweet-ai-summary",
+        ".thread-summary-ai",
+        "[data-thread-summary]",
+        ".trending-ai-summary"
+      ],
+      "css": ".tweet-ai-summary, .thread-summary-ai, [data-thread-summary], .trending-ai-summary { display: none !important; }"
+    },
+    {
+      "id": "amazon-rufus",
+      "name": "Amazon Rufus AI",
+      "category": "shopping",
+      "enabled": true,
+      "urlPatterns": ["*://*.amazon.com/*", "*://*.amazon.co.uk/*", "*://*.amazon.com.au/*"],
+      "domSelectors": [
+        ".nav-rufus-disco",
+        ".rufus-container",
+        ".rufus-conversation-container",
+        "#nav-flyout-rufus",
+        ".rufus-panel-container",
+        "[data-component='rufus']",
+        "#rufus-chat-container",
+        ".a-box.rufus",
+        "#nav-rufus-icon",
+        ".rufus-bubble",
+        ".rufus-chat-button"
+      ],
+      "css": ".nav-rufus-disco, .rufus-container, .rufus-conversation-container, #nav-flyout-rufus, .rufus-panel-container, [data-component='rufus'], #rufus-chat-container, .a-box.rufus, #nav-rufus-icon, .rufus-bubble, .rufus-chat-button { display: none !important; visibility: hidden !important; }"
+    },
+    {
+      "id": "ebay-ai-assistant",
+      "name": "eBay AI Assistant",
+      "category": "shopping",
+      "enabled": true,
+      "urlPatterns": ["*://*.ebay.com/*", "*://*.ebay.co.uk/*", "*://*.ebay.com.au/*"],
+      "domSelectors": [
+        ".ai-assistant-container",
+        "[data-ai-assistant]",
+        ".ebay-ai-help",
+        ".ai-shopping-assistant"
+      ],
+      "css": ".ai-assistant-container, [data-ai-assistant], .ebay-ai-help, .ai-shopping-assistant { display: none !important; }"
+    },
+    {
+      "id": "ebay-ai-descriptions",
+      "name": "eBay AI Descriptions",
+      "category": "shopping",
+      "enabled": true,
+      "urlPatterns": ["*://*.ebay.com/*", "*://*.ebay.co.uk/*"],
+      "domSelectors": [
+        "[data-ai-generated]",
+        ".ai-product-description",
+        ".ai-description-label",
+        ".ai-gen-badge"
+      ],
+      "css": "[data-ai-generated], .ai-product-description, .ai-description-label, .ai-gen-badge { display: none !important; }"
+    },
+    {
+      "id": "ebay-ai-messages",
+      "name": "eBay AI Messages",
+      "category": "shopping",
+      "enabled": true,
+      "urlPatterns": ["*://*.ebay.com/*", "*://*.ebay.co.uk/*"],
+      "domSelectors": [
+        ".ai-message-helper",
+        "[data-ai-message]",
+        ".message-ai-suggest",
+        ".ai-reply-suggestion"
+      ],
+      "css": ".ai-message-helper, [data-ai-message], .message-ai-suggest, .ai-reply-suggestion { display: none !important; }"
+    },
+    {
+      "id": "shopify-sidekick",
+      "name": "Shopify Sidekick",
+      "category": "shopping",
+      "enabled": true,
+      "urlPatterns": ["*://*.shopify.com/*", "*://*.myshopify.com/*"],
+      "domSelectors": [
+        ".sidekick-container",
+        "[data-shopify-sidekick]",
+        "#sidekick-panel",
+        ".sidekick-ai",
+        ".sidekick-button"
+      ],
+      "css": ".sidekick-container, [data-shopify-sidekick], #sidekick-panel, .sidekick-ai, .sidekick-button { display: none !important; }"
+    },
+    {
+      "id": "shopify-magic",
+      "name": "Shopify Magic",
+      "category": "shopping",
+      "enabled": true,
+      "urlPatterns": ["*://*.shopify.com/*", "*://*.myshopify.com/*"],
+      "domSelectors": [
+        ".shopify-magic",
+        "[data-shopify-magic]",
+        ".magic-ai-tools",
+        ".magic-write",
+        ".magic-button"
+      ],
+      "css": ".shopify-magic, [data-shopify-magic], .magic-ai-tools, .magic-write, .magic-button { display: none !important; }"
+    },
+    {
+      "id": "notion-ai",
+      "name": "Notion AI Prompts",
+      "category": "productivity",
+      "enabled": true,
+      "urlPatterns": ["*://www.notion.so/*", "*://notion.so/*"],
+      "domSelectors": [
+        ".notion-ai-prompt",
+        "[data-notion-ai]",
+        ".ai-block",
+        ".notion-ai-button",
+        ".notion-ask-ai",
+        ".notion-ai-menu"
+      ],
+      "css": ".notion-ai-prompt, [data-notion-ai], .ai-block, .notion-ai-button, .notion-ask-ai, .notion-ai-menu { display: none !important; }"
+    },
+    {
+      "id": "slack-ai",
+      "name": "Slack AI Summaries",
+      "category": "productivity",
+      "enabled": true,
+      "urlPatterns": ["*://*.slack.com/*"],
+      "domSelectors": [
+        ".p-huddle_ai",
+        "[data-slack-ai]",
+        ".c-ai_summary",
+        ".slack-ai-container",
+        ".channel-ai-summary",
+        ".slack-ai-panel"
+      ],
+      "css": ".p-huddle_ai, [data-slack-ai], .c-ai_summary, .slack-ai-container, .channel-ai-summary, .slack-ai-panel { display: none !important; }"
+    },
+    {
+      "id": "discord-ai",
+      "name": "Discord AI Summaries",
+      "category": "productivity",
+      "enabled": true,
+      "urlPatterns": ["*://*.discord.com/*"],
+      "domSelectors": [
+        ".ai-summary-discord",
+        "[data-discord-ai]",
+        ".clyde-ai",
+        ".discord-ai-panel",
+        ".clyde-container"
+      ],
+      "css": ".ai-summary-discord, [data-discord-ai], .clyde-ai, .discord-ai-panel, .clyde-container { display: none !important; }"
+    },
+    {
+      "id": "grammarly-ai",
+      "name": "Grammarly AI Rewrites",
+      "category": "productivity",
+      "enabled": true,
+      "urlPatterns": ["*://*/*"],
+      "domSelectors": [
+        ".grammarly-ai-rewrite",
+        "[data-ai-rewrite]",
+        ".grammarly-improve-button",
+        "[aria-label*='Rewrite with AI']",
+        ".grammarly-generative",
+        "[data-grammarly-go]",
+        ".grammarly-go-button"
+      ],
+      "css": ".grammarly-ai-rewrite, [data-ai-rewrite], .grammarly-improve-button, [aria-label*='Rewrite with AI'], .grammarly-generative, [data-grammarly-go], .grammarly-go-button { display: none !important; }"
+    },
+    {
+      "id": "zoom-ai",
+      "name": "Zoom AI Summaries",
+      "category": "productivity",
+      "enabled": true,
+      "urlPatterns": ["*://*.zoom.us/*"],
+      "domSelectors": [
+        ".zoom-ai-summary",
+        "[data-zoom-ai]",
+        ".meeting-ai-summary",
+        ".ai-companion",
+        ".zoom-companion"
+      ],
+      "css": ".zoom-ai-summary, [data-zoom-ai], .meeting-ai-summary, .ai-companion, .zoom-companion { display: none !important; }"
+    },
+    {
+      "id": "chrome-ai",
+      "name": "Chrome AI Features",
+      "category": "browsers",
+      "enabled": true,
+      "urlPatterns": ["*://*/*"],
+      "domSelectors": [
+        "[data-chrome-ai]",
+        ".chrome-ai-features",
+        ".chrome-help-write"
+      ],
+      "css": "[data-chrome-ai], .chrome-ai-features, .chrome-help-write { display: none !important; }"
+    },
+    {
+      "id": "brave-leo",
+      "name": "Brave Leo AI",
+      "category": "browsers",
+      "enabled": true,
+      "urlPatterns": ["*://*/*"],
+      "domSelectors": [
+        "#brave-leo",
+        ".brave-leo-panel",
+        "[data-brave-leo]",
+        ".leo-ai-button",
+        ".leo-sidebar"
+      ],
+      "css": "#brave-leo, .brave-leo-panel, [data-brave-leo], .leo-ai-button, .leo-sidebar { display: none !important; }"
+    },
+    {
+      "id": "opera-aria",
+      "name": "Opera Aria AI",
+      "category": "browsers",
+      "enabled": true,
+      "urlPatterns": ["*://*/*"],
+      "domSelectors": [
+        "#opera-aria",
+        ".aria-ai-panel",
+        "[data-opera-aria]",
+        ".aria-button",
+        ".aria-sidebar"
+      ],
+      "css": "#opera-aria, .aria-ai-panel, [data-opera-aria], .aria-button, .aria-sidebar { display: none !important; }"
+    },
+    {
+      "id": "reddit-ai",
+      "name": "Reddit AI Summaries",
+      "category": "other",
+      "enabled": true,
+      "urlPatterns": ["*://www.reddit.com/*", "*://old.reddit.com/*"],
+      "domSelectors": [
+        ".ai-summary-container",
+        ".comment-summary",
+        ".reddit-ai-summary",
+        "[data-reddit-ai]",
+        ".post-ai-recap",
+        ".ai-tldr"
+      ],
+      "css": ".ai-summary-container, .comment-summary, .reddit-ai-summary, [data-reddit-ai], .post-ai-recap, .ai-tldr { display: none !important; }"
+    },
+    {
+      "id": "stackoverflow-ai",
+      "name": "Stack Overflow AI",
+      "category": "other",
+      "enabled": true,
+      "urlPatterns": ["*://stackoverflow.com/*", "*://*.stackexchange.com/*"],
+      "domSelectors": [
+        ".ai-generated-answer",
+        "[data-ai-answer]",
+        ".s-ai-widget",
+        ".ai-answer-container",
+        ".overflow-ai"
+      ],
+      "css": ".ai-generated-answer, [data-ai-answer], .s-ai-widget, .ai-answer-container, .overflow-ai { display: none !important; }"
+    },
+    {
+      "id": "news-ai-summaries",
+      "name": "News AI Summaries",
+      "category": "other",
+      "enabled": true,
+      "urlPatterns": ["*://www.wsj.com/*", "*://www.bloomberg.com/*", "*://news.yahoo.com/*", "*://*.yahoo.com/*"],
+      "domSelectors": [
+        ".wsj-ai-summary",
+        "[data-wsj-ai]",
+        ".key-points-ai",
+        ".article-ai-summary",
+        ".bloomberg-ai-summary",
+        ".yahoo-ai-summary",
+        ".caas-ai-summary",
+        ".news-ai-summary",
+        ".ai-article-recap"
+      ],
+      "css": ".wsj-ai-summary, [data-wsj-ai], .key-points-ai, .article-ai-summary, .bloomberg-ai-summary, .yahoo-ai-summary, .caas-ai-summary, .news-ai-summary, .ai-article-recap { display: none !important; }"
+    }
+  ]
+}
